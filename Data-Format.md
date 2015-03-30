@@ -26,7 +26,8 @@ And an example of a collection of messages:
 ```
 {
 "type": "FeatureCollection",
- "features": [ 
+ "features": 
+[ 
    {
      "type": "Feature",
      "id": "TwitterMessage1",
