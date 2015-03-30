@@ -4,6 +4,8 @@ GETIOM is an open source project for representing and analyzing Geo-Tagged infor
 
 We will update this Wiki with all of our latest improvements and changes.
 
+This Wiki is splited into different sections: <a href="https://github.com/akrabi/GETIOM/wiki/Data-Format">Data Format</a>, <a href="https://github.com/akrabi/GETIOM/wiki/Clustering-Algorithms"> Clustering Algorithms</a>, link2
+
 Stay Tuned !!! :+1: :+1: :+1:
 
 snaxoa & akrabi :)
