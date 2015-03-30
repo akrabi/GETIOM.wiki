@@ -12,4 +12,4 @@ This Wiki contains different sections: <a href="https://github.com/akrabi/GETIOM
 
 Stay Tuned !!! :+1: :+1: :+1:
 
-snaxoa & akrabi :)
+<a href="https://github.com/snaxoa">snaxoa</a> & <a href="https://github.com/akrabi">akrabi</a> :)
