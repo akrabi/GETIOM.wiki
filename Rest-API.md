@@ -4,18 +4,18 @@ In order to use GETIOM, an API which allows GET requests to the database contain
 
 Parameters: None Return : The number of entries in the database
 
-/filter
+**/filter**
 
 Parameters: None Return : Return all entries in the database
 
-/filter/location/circle
+**/filter/location/circle**
 
 Parameters: Return : Return all entries for which their coordinates are inside the given circle.
 
-/filter/location/rectangle
+**/filter/location/rectangle**
 
 Parameters: Return : Return all entries for which their coordinates are inside the given rectangle.
 
-/filter/location/polygon
+**/filter/location/polygon**
 
 Parameters: Return : Return all entries for which their coordinates are inside the given polygon.
