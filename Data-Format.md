@@ -12,7 +12,7 @@ Example (A single Twitter message):
   "id": "TwitterMessage",
   "geometry": {
           "type": "Point",
-          "coordinates": [102.0, 0.6]
+          "coordinates": [40.74763055, -73.99610782]
   },
   "properties": {
     "msg": "Hello World!",
@@ -29,15 +29,28 @@ And an example of a collection of messages:
  "features": [ 
    {
      "type": "Feature",
-     "id": "TwitterMessage",
+     "id": "TwitterMessage1",
      "geometry": {
           "type": "Point",
-          "coordinates": [102.0, 0.6]
+          "coordinates": [40.74763055, -73.99610782]
       },
        "properties": {
-       "msg": "Hello World!",
+       "msg": "Hello Twitter World!",
        "time": "259797929",
-       "client":"twitter_instagram"
+       "client":"twitter_app_for_iOS"
+     }
+   },
+  {
+     "type": "Feature",
+     "id": "FacebookMessage",
+     "geometry": {
+          "type": "Point",
+          "coordinates": [33.75721055, -80.98310782]
+      },
+       "properties": {
+       "msg": "Hello Facebook World!",
+       "time": "259797929",
+       "client":"facebook_android_client"
      }
    }
  ]
