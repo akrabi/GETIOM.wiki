@@ -1,6 +1,6 @@
 In order to use GETIOM, an API which allows GET requests to the database containing the GeoTagged information and returning it in the specified GeoJSON format. The API has a REST like url structure but requires only GET requests to be implemented. Therefore, from now on all paths refer specifically to GET requests to those paths.
 
-/dbsize
+**/dbsize**
 
 Parameters: None Return : The number of entries in the database
 
