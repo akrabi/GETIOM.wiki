@@ -22,7 +22,7 @@ Example (A single Twitter message):
 }
 ```
 
-And an example of a collection of messages:
+And an collection of messages example:
 ```
 {
 "type": "FeatureCollection",
