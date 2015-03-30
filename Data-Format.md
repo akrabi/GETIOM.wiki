@@ -25,16 +25,21 @@ Example (A single Twitter message):
 And an example of a collection of messages:
 ```
 {
-  "type": "Feature",
-  "id": "TwitterMessage",
-  "geometry": {
+"type": "FeatureCollection",
+ "features": [ 
+   {
+     "type": "Feature",
+     "id": "TwitterMessage",
+     "geometry": {
           "type": "Point",
           "coordinates": [102.0, 0.6]
-  },
-  "properties": {
-    "msg": "Hello World!",
-    "time": "259797929",
-    "client":"twitter_instagram"
-  }
+      },
+       "properties": {
+       "msg": "Hello World!",
+       "time": "259797929",
+       "client":"twitter_instagram"
+     }
+   }
+ ]
 }
 ```
