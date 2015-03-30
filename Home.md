@@ -2,7 +2,7 @@
 
 
 GETIOM is an open source project for representing and analyzing Geo-Tagged information on Google Maps.
-The project is based on <a href="https://nodejs.org/">Node.js</a> Platform and other Open-Source Algorithms.
+The project is based on <a href="https://nodejs.org/">Node.js</a> platform and other Open-Source algorithms.
 
 This Wiki will be updated regularly with all of our latest improvements and changes.
 
