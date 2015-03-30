@@ -3,6 +3,7 @@ The information we work with is formatted as GeoJSON. More precisely, each GeoJS
 
 Example (A twitter message):
 
+```
 {
   "type": "Feature",
   "id": "TwitterMessage",
@@ -16,3 +17,4 @@ Example (A twitter message):
     "client":"twitter_instagram"
   }
 }
+```
