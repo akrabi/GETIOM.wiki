@@ -39,7 +39,7 @@ In order to add your server to the project, go to the app.js file (located under
 
 * **/filter/location/polygon**
 
-  **_Parameters_**: <br>
+  **_Parameters_**: TO BE IMPLEMENTED.<br>
   **_Return_** : Return all entries for which their coordinates are inside the given polygon.
 
 ***
