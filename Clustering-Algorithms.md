@@ -1,2 +1,8 @@
 Currently <a href="https://github.com/akrabi/GETIOM">GETIOM</a> is supporting 3 clustering algorithms:
 * <a href="http://en.wikipedia.org/wiki/Hierarchical_clustering">Hierarchical Clustering</a>
+* <a href="http://en.wikipedia.org/wiki/K-means_clustering">K-means Clustering</a>
+* Grid Clustering (Not yet fully implemented)
+
+In order to run and use these algorithms - You can choose each one in the clustering menu during the flow.
+
+Manually adding clustering will be added later to the project.
