@@ -14,22 +14,32 @@ In order to add your server to the project, go to the app.js file (located under
  **_Parameters_**: None.<br>
  **_Return_**: The number of entries in the database.
 
+***
+
 * **/filter**
 
   **_Parameters_**: None.<br>
   **_Return_**: Return all entries in the database.
+
+***
 
 * **/filter/location/circle** 
 
   **_Parameters_**: <br> 
   **_Return_** : Return all entries for which their coordinates are inside the given circle.
 
+***
+
 * **/filter/location/rectangle**
 
   **_Parameters_**: <br>
   **_Return_** : Return all entries for which their coordinates are inside the given rectangle.
 
+***
+
 * **/filter/location/polygon**
 
   **_Parameters_**: <br>
   **_Return_** : Return all entries for which their coordinates are inside the given polygon.
+
+***
