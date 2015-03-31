@@ -9,29 +9,27 @@ In order to add your server to the project, go to the app.js file (located under
 
 ###  REST Examples
 
-**/dbsize**
+* **/dbsize**
 
-**_Parameters_**: None.<br>
-**_Return_**: The number of entries in the database.
+ **_Parameters_**: None.<br>
+ **_Return_**: The number of entries in the database.
 
-2. **/filter**
+* **/filter**
 
-**_Parameters_**: None.<br>
-**_Return_**: Return all entries in the database.
+  **_Parameters_**: None.<br>
+  **_Return_**: Return all entries in the database.
 
-3. **/filter/location/circle** <br>
-<br>
-**_Parameters_**: <br>
-**_Return_** : Return all entries for which their coordinates are inside the given circle.<br>
-<br>
+* **/filter/location/circle** 
 
-4. **/filter/location/rectangle**
+  **_Parameters_**: <br> 
+  **_Return_** : Return all entries for which their coordinates are inside the given circle.
 
-**_Parameters_**: <br>
-**_Return_** : Return all entries for which their coordinates are inside the given rectangle.
+* **/filter/location/rectangle**
 
-5. **/filter/location/polygon**
+  **_Parameters_**: <br>
+  **_Return_** : Return all entries for which their coordinates are inside the given rectangle.
 
-**_Parameters_**: <br>
-**_Return_** : Return all entries for which their coordinates are inside the given polygon.
-</ul>
+* **/filter/location/polygon**
+
+  **_Parameters_**: <br>
+  **_Return_** : Return all entries for which their coordinates are inside the given polygon.
