@@ -32,7 +32,7 @@ In order to add your server to the project, go to the app.js file (located under
 
 * **/filter/location/rectangle**
 
-  **_Parameters_**: <br>
+  **_Parameters_**: lat1,lng1,lat2,lng2 - which are the bounding edges of the rectangle.<br>
   **_Return_** : Return all entries for which their coordinates are inside the given rectangle.
 
 ***
