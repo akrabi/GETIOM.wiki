@@ -25,7 +25,7 @@ In order to add your server to the project, go to the app.js file (located under
 
 * **/filter/location/circle** 
 
-  **_Parameters_**: <br> 
+  **_Parameters_**: lat,lng,radius. <br> 
   **_Return_** : Return all entries for which their coordinates are inside the given circle.
 
 ***
