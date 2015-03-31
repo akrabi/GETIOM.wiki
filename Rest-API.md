@@ -5,27 +5,29 @@ In order to add your server to the project, go to the app.js file (located under
 `var restURL = "http://localhost:8081/messages"`
 
 
-
 ***
 
 ###  REST Examples
 
 1. **/dbsize**
 
-_Parameters_: None.
-_Return_: The number of entries in the database
+**_Parameters_**: None.<br>
+**_Return_**: The number of entries in the database.
 
 2. **/filter**
 
-Parameters: None Return : Return all entries in the database
+**_Parameters_**: None.<br>
+**_Return_**: Return all entries in the database.
 
 3. **/filter/location/circle**
 
-Parameters: Return : Return all entries for which their coordinates are inside the given circle.
+**_Parameters_**: <br>
+**_Return_** : Return all entries for which their coordinates are inside the given circle.
 
 4. **/filter/location/rectangle**
 
-Parameters: Return : Return all entries for which their coordinates are inside the given rectangle.
+**_Parameters_**: <br>
+**_Return_** : Return all entries for which their coordinates are inside the given rectangle.
 
 5. **/filter/location/polygon**
 
