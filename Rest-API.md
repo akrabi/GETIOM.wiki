@@ -12,7 +12,8 @@ In order to add your server to the project, go to the app.js file (located under
 
 **/dbsize**
 
-Parameters: None Return : The number of entries in the database
+_Parameters_: None.
+_Return_: The number of entries in the database
 
 **/filter**
 
