@@ -13,3 +13,4 @@ Manually adding clustering will be added later to the project.
 We use <a href="https://github.com/harthur/clusterfck">Clusterfck</a>, which is a JS cluster analysis open-source library.
 `hcluster` returns an object that represents the hierarchy of the clusters with left and right subtrees. The leaf clusters have a value property which is the vector from the data set.
 You can specify the distance metric, one of `euclidean` (default), `manhattan`, and `max`. The linkage criterion is the third argument, one of `average` (default), `single`, and `complete`.
+For more information - please check their <a href="https://github.com/harthur/clusterfck">Github</a> project.
