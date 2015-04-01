@@ -6,3 +6,8 @@ Currently <a href="https://github.com/akrabi/GETIOM">GETIOM</a> is supporting 3 
 In order to run and use these algorithms - You can choose each one in the clustering menu during the flow.
 
 Manually adding clustering will be added later to the project.
+
+***
+### Hierarchical Clustering
+
+We use <a href="https://github.com/harthur/clusterfck">Clusterfck</a>, which is a JS cluster analysis open-source library.
