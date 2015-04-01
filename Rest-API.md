@@ -7,7 +7,7 @@ In order to add your server to the project, go to the app.js file (located under
 
 ***
 
-###  REST Examples
+###  REST API
 
 * **/dbsize**
 
