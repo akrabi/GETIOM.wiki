@@ -11,8 +11,6 @@ For example, a Rectangle filtering:
   **_Parameters_**: lat1,lng1,lat2,lng2 - which are the bounding edges of the rectangle.<br>
   **_Return_** : Return all entries for which their coordinates are inside the given rectangle.
 
-***
-
 You can read more about it in our <a href="https://github.com/akrabi/GETIOM/wiki/Rest-API">REST API</a> Wiki.
 ***
 
